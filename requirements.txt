@@ -4,7 +4,7 @@ sentence-transformers
 transformers
 faiss-cpu
 torch==2.10.0
-torchvision==0.16.0
+torchvision==0.25.0
 numpy
 scikit-learn
 langchain-text-splitters
