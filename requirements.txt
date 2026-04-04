@@ -3,7 +3,7 @@ pymupdf
 sentence-transformers
 transformers
 faiss-cpu
-torch==2.1.0
+torch==2.10.0
 torchvision==0.16.0
 numpy
 scikit-learn
